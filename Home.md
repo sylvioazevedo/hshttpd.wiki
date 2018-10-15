@@ -12,4 +12,12 @@ It is a IntelliJ project, using Gradle. The server was developed in Groovy, plea
 
 From git clone command:
 
-> git clone 
+> git clone https://github.com/sylvioazevedo/hshttpd.git
+
+Just gradle it:
+
+> gradle shadowJar
+
+And then just invoke like a Jar program:
+
+> java -jar build/libs/hshttpd-1.0-SNAPSHOT-all.jar 
